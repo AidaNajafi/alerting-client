@@ -16,9 +16,9 @@ class AlertingClient:
     def fire(
         self,
         name: str,
-        *,
         message: str = "",
-        labels: dict[str, str] | None = None,
+        labels: dict[str, Any] | None = None,
+        *,
         dedupe: bool = True,
         raise_on_error: bool = False,
     ) -> dict: ...
@@ -62,4 +62,4 @@ When fail-soft error:
 - Method: `POST`
 - URL: webhook URL
 - Body: `{"text": "<markdown-ish plain text>", "channel": "<optional>"}`
-- `text` MUST contain alert `name`, `message`, and each label as `` `key`=`value` `` lines.
+- `text` MUST contain alert `name`, `message`, and each label as `**key:** \`value\`` lines.

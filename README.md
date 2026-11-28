@@ -9,7 +9,7 @@
 ## Install
 
 ```bash
-pip install "git+https://github.com/<org>/alerting-client.git"
+pip install "git+https://github.com/AidaNajafi/alerting-client.git@V1"
 # or after PyPI publish:
 # pip install alerting-client
 ```
@@ -17,7 +17,7 @@ pip install "git+https://github.com/<org>/alerting-client.git"
 Poetry:
 
 ```bash
-poetry add "git+https://github.com/<org>/alerting-client.git"
+poetry add "git+https://github.com/AidaNajafi/alerting-client.git#V1"
 ```
 
 ## Usage

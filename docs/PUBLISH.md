@@ -1,17 +1,16 @@
 # Publish to GitHub
 
-Local git repo is initialized on `main`. Create a public GitHub repo and push:
+Local git repo tracks `V1` on `origin` (`git@github.com:AidaNajafi/alerting-client.git`):
 
 ```bash
 cd /home/aida/alerting-client
-git remote add origin git@github.com:<org>/alerting-client.git
-git push -u origin main
+git push -u origin V1
 ```
 
 Consumers:
 
 ```bash
-poetry add "git+https://github.com/<org>/alerting-client.git"
+poetry add "git+https://github.com/AidaNajafi/alerting-client.git#V1"
 ```
 
 Optional later: publish wheels to PyPI / GitHub Releases.
